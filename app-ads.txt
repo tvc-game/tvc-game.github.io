@@ -1,7 +1,5 @@
 OWNERDOMAIN=tvc-game.github.io
 CONTACT=tvcglobal.ltd.contact@protonmail.com
-MANAGERDOMAIN=premiumads.com
-INVENTORYPARTNERDOMAIN=premiumads.com
 
 152media.info, 152M1093, RESELLER
 152media.info, 152M1121, RESELLER
